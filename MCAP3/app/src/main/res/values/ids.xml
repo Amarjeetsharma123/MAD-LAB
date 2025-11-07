@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="rootLayout" type="id" />
+    <item name="colorText" type="id" />
+    <item name="color_red" type="id" />
+    <item name="color_green" type="id" />
+    <item name="color_blue" type="id" />
+    <item name="color_yellow" type="id" />
+</resources>

@@ -1,0 +1,8 @@
+<resources>
+    <!-- Base application theme with no ActionBar -->
+    <style name="Base.Theme.MCA4" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your theme here -->
+    </style>
+
+    <style name="Theme.MCA4" parent="Base.Theme.MCA4" />
+</resources>
